@@ -108,3 +108,8 @@ repositories:
     spec:
       description: "The tool registry. Your CLI tools, managed with npm"
       topics: [npm, npm-registry]
+  - name: yogi
+    spec:
+      description: An encrypted group diary that shares who wrote and when
+      homepage: https://yogi.ras0q.com
+      topics: [cloudflare-workers, diary, e2ee, hono, typescript]
